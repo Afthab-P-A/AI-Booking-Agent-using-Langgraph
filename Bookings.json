@@ -1,0 +1,58 @@
+[
+    {
+        "B_id": 1,
+        "customer_name": "Afthab",
+        "service": "Haircut",
+        "time": "2025-09-16 15:00",
+        "staff": "Aisha Khan"
+    },
+    {
+        "B_id": 2,
+        "customer_name": "ABc",
+        "service": "Haircut",
+        "time": "2025-09-16 09:00",
+        "staff": "Aisha Khan"
+    },
+    {
+        "id": 3,
+        "customer_name": "Azeez",
+        "service": "Facial",
+        "time": "2025-09-19 09:00",
+        "staff": "Aisha Khan"
+    },
+    {
+        "B_id": 4,
+        "customer_name": "Akib",
+        "service": "Facial",
+        "time": "2025-09-19 09:00",
+        "staff": "Ali Mohammed"
+    },
+    {
+        "B_id": 5,
+        "customer_name": "Afthab",
+        "service": "Body Scrub",
+        "time": "2025-09-19 09:00",
+        "staff": "Sara Ahmed"
+    },
+    {
+        "B_id": 6,
+        "customer_name": "Afthab",
+        "service": "Haircut",
+        "time": "2025-09-19 17:00",
+        "staff": "Aisha Khan"
+    },
+    {
+        "B_id": 7,
+        "customer_name": "Faadhi",
+        "service": "Body Scrub",
+        "time": "2025-09-20 09:00",
+        "staff": "Sara Ahmed"
+    },
+    {
+        "B_id": 8,
+        "customer_name": "adith",
+        "service": "Haircut",
+        "time": "2025-09-22 17:00",
+        "staff": "Aisha Khan"
+    }
+]

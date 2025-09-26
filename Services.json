@@ -1,0 +1,12 @@
+[
+    {"id": 1, "name": "Haircut","s_id" : 1, "duration_minutes": 45, "price": 50, "category": "Hair"},
+    {"id": 2, "name": "Facial","s_id" : 2, "duration_minutes": 60, "price": 150, "category": "Wellness"},
+    {"id": 3, "name": "Massage", "s_id":[1,2], "duration_minutes": 60, "price": 200, "category": "Wellness"},
+    {"id": 4, "name": "Manicure", "s_id":1, "duration_minutes": 30, "price": 70, "category": "Nails"},
+    {"id": 5, "name": "Pedicure", "s_id":1, "duration_minutes": 45, "price": 90, "category": "Nails"},
+    {"id": 6, "name": "Hair Coloring", "s_id":1, "duration_minutes": 90, "price": 200, "category": "Hair"},
+    {"id": 7, "name": "Hair Styling", "s_id":1, "duration_minutes": 60, "price": 100, "category": "Hair"},
+    {"id": 8, "name": "Body Scrub", "s_id":3, "duration_minutes": 60, "price": 180, "category": "Wellness"},
+    {"id": 9, "name": "Makeup Application", "s_id":1, "duration_minutes": 60, "price": 120, "category": "Beauty"},
+    {"id": 10, "name": "Eyebrow Shaping", "s_id":1, "duration_minutes": 30, "price": 40, "category": "Beauty"}
+]

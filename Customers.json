@@ -1,0 +1,58 @@
+[
+    {
+        "c_id": 1,
+        "name": "Sara Ibrahim",
+        "phone": "+971500000101",
+        "email": "sara.ibrahim@example.com",
+        "preferences": [
+            "Haircut",
+            "Facial"
+        ]
+    },
+    {
+        "c_id": 2,
+        "name": "Omar Khaled",
+        "phone": "+971500000102",
+        "email": "omar.khaled@example.com",
+        "preferences": [
+            "Massage"
+        ]
+    },
+    {
+        "c_id": 3,
+        "name": "Akib",
+        "phone": "",
+        "email": "",
+        "preferences": [
+            "Facial"
+        ]
+    },
+    {
+        "c_id": 4,
+        "name": "Afthab",
+        "phone": "",
+        "email": "",
+        "preferences": [
+            "Body Scrub",
+            "Haircut"
+        ]
+    },
+    {
+        "c_id": 5,
+        "name": "Faadhi",
+        "phone": "",
+        "email": "",
+        "preferences": [
+            "Body Scrub"
+        ]
+    },
+    {
+        "c_id": 6,
+        "name": "adith",
+        "phone": "",
+        "email": "",
+        "preferences": [
+            "Haircut"
+        ]
+    }
+]
